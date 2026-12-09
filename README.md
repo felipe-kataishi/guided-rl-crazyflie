@@ -11,7 +11,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Crazyflie%202.1-00a0e4.svg)](https://www.bitcraze.io/products/crazyflie-2-1/)
 
-[Paper](#citation) | [Video](https://youtu.be/1tGmdRbdaCs) | [Quick start](#quick-start) | [Results](#results)
+[Paper](#citation) | [Video](https://youtu.be/wVPvYGx13co) | [Quick start](#quick-start) | [Results](#results)
 
 <img src="media/cf_fly.png" alt="Crazyflie 2.1 tracking a figure-eight trajectory under the PAG controller" width="640">
 
