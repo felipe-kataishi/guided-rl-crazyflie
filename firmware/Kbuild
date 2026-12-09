@@ -1,0 +1,16 @@
+obj-y += pag_controller.o
+obj-y += pag_policy.o
+obj-y += pag_obs.o
+obj-y += pag_pid.o
+obj-y += pag_nn.o
+obj-y += pag_bench.o
+obj-y += generated/
+
+ccflags-y += -I$(src) -I$(src)/generated
+
+# The Crazyflie firmware is built with -Os, so that is what the reported
+# inference times reflect -- it is the setting a deployed image would use.
+# The last -O wins in GCC, so `make PAG_OPT=-O2` re-optimises *only* these
+# objects for speed, which is a useful second data point for the dense
+# matrix-vector loop (at the cost of some flash).
+ccflags-y += $(PAG_OPT)

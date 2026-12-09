@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Efficient Quadrotor Control via Policy-Guided Reinforcement Learning on Embedded Platforms"
+abstract: >-
+  Perturbed Action Guided (PAG) reinforcement learning for quadrotor control:
+  a learned bounded perturbation around a classical guide controller, trained
+  in simulation and deployed zero-shot on a Crazyflie 2.1, with onboard
+  measurements of flash, RAM and inference time.
+
+  - family-names: "KATAOKA ISHIKAWA, MAVKOV, ALLIBERT"
+    given-names: "Felipe, Bojan, Mavkov"
+    affiliation: "Université Côte d’Azur, Laboratory I3S"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+
+repository-code: "https://github.com/felipe-kataishi/guided-rl-crazyflie"
+license: MIT
+keywords:
+  - reinforcement learning
+  - quadrotor
+  - embedded systems
+  - sim-to-real
+  - Crazyflie
+
+# TODO
+# preferred-citation:
+#   type: article
+#   title: "Efficient Quadrotor Control via Policy-Guided Reinforcement Learning on Embedded Platforms"
+#   authors:
+#     - family-names: "FILL-IN"
+#       given-names: "FILL-IN"
+#   journal: "Mechatronics"
+#   year: 2026
+#   doi: "FILL-IN"

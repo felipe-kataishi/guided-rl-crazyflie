@@ -1,0 +1,14 @@
+# Kbuild builds the out-of-tree objects in place
+firmware/build/
+*.o
+.*.o.cmd
+
+# host verification artefacts
+*.so
+__pycache__/
+tools/cache/
+
+# flight logs land here; the ones referenced by the README are committed
+results/flight_*.csv
+!results/flight_sim_pid_live.csv
+!results/flight_pag_16_8_shadow.csv

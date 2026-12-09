@@ -1,0 +1,4 @@
+obj-y += pag_weights.o
+
+ccflags-y += -I$(src)/.. -I$(src)
+ccflags-y += $(PAG_OPT)

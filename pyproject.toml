@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pag-crazyflie"
+version = "1.0.0"
+description = "Perturbed Action Guided RL for quadrotors: simulation training and Crazyflie 2.1 embedded deployment"
+readme = "README.md"
+requires-python = ">=3.8"
+
+# Pin these to the versions actually used for the reported results before
+# publishing -- see the environment table in README.md.
+dependencies = [
+    "numpy",
+    "scipy",
+    "pybullet",
+    "torch",
+    "gymnasium",
+    "stable-baselines3",
+    "matplotlib",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+# Exporting the policies and verifying the C against the training code needs
+# neither gymnasium nor stable-baselines3.
+embedded = ["numpy", "scipy", "pybullet", "torch"]
+# Talking to the drone.
+hardware = ["cflib"]
+
+[tool.setuptools.packages.find]
+include = ["gym_pybullet_drones*"]
+
+[tool.setuptools.package-data]
+"gym_pybullet_drones" = ["assets/*.urdf", "assets/*.dae", "assets/**/*", "configs/**/*.yaml"]

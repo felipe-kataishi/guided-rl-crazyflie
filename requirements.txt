@@ -1,0 +1,16 @@
+# Embedded half: export the policies, verify the C against the training code.
+# This is all that tools/ and firmware/ need.
+numpy
+scipy
+pybullet       # quaternion utilities used by the guide
+torch          # reads the SB3 checkpoints; CPU-only is enough
+
+# Simulation and training (gym_pybullet_drones/).
+gymnasium
+stable-baselines3
+matplotlib
+pyyaml
+cvxpy          # only for the MPC baseline in envs/expert/MPC.py
+
+# Hardware tools only (tools/bench_onboard.py, tools/fly_hover.py).
+cflib

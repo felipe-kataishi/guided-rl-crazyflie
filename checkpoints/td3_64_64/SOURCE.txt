@@ -1,0 +1,2 @@
+TD3 alone [64,64]
+original training run: WAYPOINTTRACKING_Env_TD3/OBS_KIN_V2_ACT_SRT/Paper/06.02.2025_09.30.03

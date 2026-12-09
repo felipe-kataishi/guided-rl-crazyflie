@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Felipe Kataoka Ishikawa
+Copyright (c) 2026 The guided-rl-crazyflie authors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Portions of `gym_pybullet_drones/` derive from gym-pybullet-drones
+(https://github.com/utiasDSL/gym-pybullet-drones), MIT License,
+Copyright (c) 2020 Jacopo Panerati.

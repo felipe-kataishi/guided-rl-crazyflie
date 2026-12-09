@@ -1,0 +1,119 @@
+{
+  "generated": "2026-11-18T15:14:46",
+  "obs_dim": 24,
+  "act_dim": 4,
+  "variants": [
+    {
+      "id": 0,
+      "tag": "cf_pid",
+      "kind": "cf_pid",
+      "label": "Crazyflie stock PID",
+      "phi": 0.0,
+      "checkpoint": null,
+      "arch": null,
+      "n_params": 0,
+      "weight_bytes": 0
+    },
+    {
+      "id": 1,
+      "tag": "sim_pid",
+      "kind": "sim_pid",
+      "label": "PID alone",
+      "phi": 0.0,
+      "checkpoint": null,
+      "arch": null,
+      "n_params": 0,
+      "weight_bytes": 0
+    },
+    {
+      "id": 2,
+      "tag": "td3_64_64",
+      "kind": "td3",
+      "label": "TD3 alone [64,64]",
+      "phi": 0.0,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3/OBS_KIN_V2_ACT_SRT/Paper/06.02.2025_09.30.03",
+      "arch": [
+        64,
+        64
+      ],
+      "n_in": 24,
+      "n_params": 6020,
+      "weight_bytes": 24080
+    },
+    {
+      "id": 3,
+      "tag": "pag_64_64",
+      "kind": "pag",
+      "label": "PID+TD3 [64,64]",
+      "phi": 0.3,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3_GUIDE/OBS_KIN_V2_ACT_SRT/02.07.2025_16.25.11",
+      "arch": [
+        64,
+        64
+      ],
+      "n_in": 28,
+      "n_params": 6276,
+      "weight_bytes": 25104
+    },
+    {
+      "id": 4,
+      "tag": "pag_32_32",
+      "kind": "pag",
+      "label": "PID+TD3 [32,32]",
+      "phi": 0.3,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3_GUIDE/OBS_KIN_V2_ACT_SRT/03.24.2025_18.15.30",
+      "arch": [
+        32,
+        32
+      ],
+      "n_in": 28,
+      "n_params": 2116,
+      "weight_bytes": 8464
+    },
+    {
+      "id": 5,
+      "tag": "pag_32_15",
+      "kind": "pag",
+      "label": "PID+TD3 [32,15]",
+      "phi": 0.3,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3_GUIDE/OBS_KIN_V2_ACT_SRT/03.24.2025_18.16.43",
+      "arch": [
+        32,
+        15
+      ],
+      "n_in": 28,
+      "n_params": 1487,
+      "weight_bytes": 5948
+    },
+    {
+      "id": 6,
+      "tag": "pag_16_16",
+      "kind": "pag",
+      "label": "PID+TD3 [16,16]",
+      "phi": 0.3,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3_GUIDE/OBS_KIN_V2_ACT_SRT/03.27.2025_09.50.01",
+      "arch": [
+        16,
+        16
+      ],
+      "n_in": 28,
+      "n_params": 804,
+      "weight_bytes": 3216
+    },
+    {
+      "id": 7,
+      "tag": "pag_16_8",
+      "kind": "pag",
+      "label": "PID+TD3 [16,8]",
+      "phi": 0.3,
+      "checkpoint": "WAYPOINTTRACKING_Env_TD3_GUIDE/OBS_KIN_V2_ACT_SRT/03.27.2025_09.51.25",
+      "arch": [
+        16,
+        8
+      ],
+      "n_in": 28,
+      "n_params": 636,
+      "weight_bytes": 2544
+    }
+  ]
+}
