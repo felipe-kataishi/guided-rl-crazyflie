@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+
+<robot name="gate">
+
+  <link concave="yes" name="base_link"> 
+
+    <inertial>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <mass value="0.0"/>
+      <inertia ixx="100" ixy="100.0" ixz="100.0" iyy="100" iyz="100.0" izz="100"/>
+    </inertial>
+
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <!-- <gate size="2.0 0.1 2.0" /> -->
+        <mesh filename="./gate.obj" scale="0.2 0.30 0.2"/> 
+      </geometry> 
+      <material name="black">
+        <color rgba="0. 0. 0. 0.99"/>
+      </material> 
+    </visual>
+
+    <collision concave="yes">
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+        <mesh filename="./gate.obj" scale="0.15 0.30 0.15"/>
+      </geometry>
+    </collision>  
+
+  </link>
+
+</robot>
+

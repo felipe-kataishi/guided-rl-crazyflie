@@ -1,0 +1,36 @@
+# Configuration file for the TD3 algorithm.
+# Matches the settings used in the referenced paper.
+
+# --- RL hyperparameters ---
+rl_hyperparams:
+  policy: "MlpPolicy" # Policy network architecture
+  # env: "" # Environment type, class or name
+  learning_rate: 0.0003 # Learning rate for agents
+  buffer_size: # Size of replay buffer
+  learning_starts: # Steps of the model to collect before learning starts
+  batch_size: 4096 # Number of samples per minibatch
+  tau: # Soft update coefficient ("Polyak update")
+  gamma: 0.99 # Discount factor
+  train_freq: # Update the model evey train_freq steps
+  gradient_steps: # Gradient steps to do after each rollout
+  action_nose: # Action noise type
+  replay_buffer_class: None # Replay buffer class
+  replay_buffer_kwargs: None # Keyword arguments to replay buffer
+  optimize_memory_usage: False # Enable a memory efficient variant
+  n_steps: 1 # n-step return if n_steps>1 
+  policy_delay: 2 # Policy and target networks will only be updated once every policy_delay
+  target_policy_noise: 0.2 # Standard deviation of Gaussian noise added to target policy 
+  target_noise_clip: 0.5 # Limit for absolute value of target policy smoothing noise
+  stats_window_size: 100 # Window size for the rollout logging
+  # tensorboard_log: None # Log to tensorboard
+  policy_kwargs: None # Additional arguments to pass to the policy
+  verbose: 1 # Verbosity level: 0 no output, 1 info, 2 debug
+  # device: "auto" # Device (cpu, cuda, auto)
+  _init_setup_model: True # Whether to build the network at the creation of the object
+
+# --- Agent parameters ---
+agent:
+  net_arch:
+    pi: [64, 64] # Policy network's hidden layers
+    vf: [64, 64] # Value network's hidden layers
+  activation_fn: "Tanh" # Activation function
