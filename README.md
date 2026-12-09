@@ -7,7 +7,7 @@
 *Université Côte d’Azur, Laboratory I3S*
 
 [![Paper](https://img.shields.io/badge/Paper-Mechatronics-b31b1b.svg)](#citation)
-[![Video](https://img.shields.io/badge/Video-YouTube-red.svg)](https://youtu.be/1tGmdRbdaCs)
+[![Video](https://img.shields.io/badge/Video-YouTube-red.svg)](https://youtu.be/wVPvYGx13co)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Crazyflie%202.1-00a0e4.svg)](https://www.bitcraze.io/products/crazyflie-2-1/)
 
