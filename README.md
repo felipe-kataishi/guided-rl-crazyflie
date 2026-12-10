@@ -171,7 +171,6 @@ Copy a `best_model.zip` into `checkpoints/<tag>/` to export it.
 > **Training `td3_guide` as shipped produces an LQR-guided policy, not the
 > PID-guided one the bundled checkpoints contain.** Switch all three to
 > `PIDControl` before reproducing the PID-TD3 results.
-> *TODO: make this a command-line option instead.*
 
 ### 2. Export the policies
 
